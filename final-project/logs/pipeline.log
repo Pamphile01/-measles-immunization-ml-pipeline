@@ -1,0 +1,54 @@
+2026-08-07 15:51:38 INFO Using most recent raw file: data\raw\whs4_100_2026-08-07_141154.json
+2026-08-07 15:51:38 INFO Loading raw JSON from data\raw\whs4_100_2026-08-07_141154.json
+2026-08-07 15:51:38 INFO Read 5337 records from file
+2026-08-07 15:51:38 INFO Inserted 37 new rows (duplicates skipped)
+2026-08-07 16:08:51 INFO Using most recent raw file: data\raw\whs4_100_2026-08-07_141154.json
+2026-08-07 16:08:51 INFO Loading raw JSON from data\raw\whs4_100_2026-08-07_141154.json
+2026-08-07 16:08:51 INFO Read 5337 records from file
+2026-08-07 16:08:52 INFO Inserted 0 new rows (duplicates skipped)
+2026-08-07 16:12:48 INFO Loaded 5337 rows from raw_measles_data
+2026-08-07 16:12:48 INFO Rebuilt clean_measles_data with 5051 rows
+2026-08-07 17:23:41 INFO Starting extract for indicator WHS4_100
+2026-08-07 17:23:41 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 1/3)
+2026-08-07 17:23:45 INFO Attempt 1 succeeded - 5337 rows received
+2026-08-07 17:23:46 INFO Saved raw response to data\raw\whs4_100_2026-08-07_172345.json
+2026-08-07 17:23:46 INFO Extraction completed successfully
+2026-08-07 17:30:20 INFO Starting extract for indicator WHS4_100
+2026-08-07 17:30:20 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 1/3)
+2026-08-07 17:30:23 INFO Attempt 1 succeeded - 5337 rows received
+2026-08-07 17:30:23 INFO Saved raw response to data\raw\whs4_100_2026-08-07_173023.json
+2026-08-07 17:30:23 INFO Extraction completed successfully
+2026-08-07 17:35:23 INFO Using most recent raw file: data\raw\whs4_100_2026-08-07_173023.json
+2026-08-07 17:35:23 INFO Loading raw JSON from data\raw\whs4_100_2026-08-07_173023.json
+2026-08-07 17:35:23 INFO Read 5337 records from file
+2026-08-07 17:35:23 INFO Inserted 0 new rows (duplicates skipped)
+2026-08-07 17:40:28 INFO === Pipeline run started ===
+2026-08-07 17:40:28 INFO Step 1/3: Extract
+2026-08-07 17:40:28 INFO Starting extract for indicator WHS4_100
+2026-08-07 17:40:28 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 1/3)
+2026-08-07 17:40:28 WARNING Attempt 1 failed: HTTPSConnectionPool(host='ghoapi.azureedge.net', port=443): Max retries exceeded with url: /api/WHS4_100 (Caused by NameResolutionError("HTTPSConnection(host='ghoapi.azureedge.net', port=443): Failed to resolve 'ghoapi.azureedge.net' ([Errno 11001] getaddrinfo failed)"))
+2026-08-07 17:40:28 INFO Waiting 5 seconds before retrying...
+2026-08-07 17:40:33 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 2/3)
+2026-08-07 17:40:33 WARNING Attempt 2 failed: HTTPSConnectionPool(host='ghoapi.azureedge.net', port=443): Max retries exceeded with url: /api/WHS4_100 (Caused by NameResolutionError("HTTPSConnection(host='ghoapi.azureedge.net', port=443): Failed to resolve 'ghoapi.azureedge.net' ([Errno 11001] getaddrinfo failed)"))
+2026-08-07 17:40:33 INFO Waiting 5 seconds before retrying...
+2026-08-07 17:40:38 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 3/3)
+2026-08-07 17:40:38 WARNING Attempt 3 failed: HTTPSConnectionPool(host='ghoapi.azureedge.net', port=443): Max retries exceeded with url: /api/WHS4_100 (Caused by NameResolutionError("HTTPSConnection(host='ghoapi.azureedge.net', port=443): Failed to resolve 'ghoapi.azureedge.net' ([Errno 11001] getaddrinfo failed)"))
+2026-08-07 17:40:38 ERROR All retry attempts exhausted. Giving up.
+2026-08-07 17:40:38 ERROR Pipeline FAILED at Extract step: HTTPSConnectionPool(host='ghoapi.azureedge.net', port=443): Max retries exceeded with url: /api/WHS4_100 (Caused by NameResolutionError("HTTPSConnection(host='ghoapi.azureedge.net', port=443): Failed to resolve 'ghoapi.azureedge.net' ([Errno 11001] getaddrinfo failed)"))
+2026-08-07 17:47:10 INFO === Pipeline run started ===
+2026-08-07 17:47:10 INFO Step 1/3: Extract
+2026-08-07 17:47:10 INFO Starting extract for indicator WHS4_100
+2026-08-07 17:47:10 INFO Requesting https://ghoapi.azureedge.net/api/WHS4_100 (attempt 1/3)
+2026-08-07 17:47:13 INFO Attempt 1 succeeded - 5337 rows received
+2026-08-07 17:47:13 INFO Saved raw response to data\raw\whs4_100_2026-08-07_174713.json
+2026-08-07 17:47:13 INFO Extraction completed successfully
+2026-08-07 17:47:13 INFO Step 2/3: Load raw
+2026-08-07 17:47:13 INFO Using most recent raw file: data\raw\whs4_100_2026-08-07_174713.json
+2026-08-07 17:47:13 INFO Loading raw JSON from data\raw\whs4_100_2026-08-07_174713.json
+2026-08-07 17:47:13 INFO Read 5337 records from file
+2026-08-07 17:47:14 INFO Inserted 0 new rows (duplicates skipped)
+2026-08-07 17:47:14 INFO Step 3/3: Load clean
+2026-08-07 17:47:14 INFO Loaded 5337 rows from raw_measles_data
+2026-08-07 17:47:14 INFO Rebuilt clean_measles_data with 5051 rows
+2026-08-07 17:47:14 INFO Load Clean step wrote 5051 rows
+2026-08-07 17:47:14 INFO === Pipeline run completed successfully ===
